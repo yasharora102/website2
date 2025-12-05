@@ -340,7 +340,7 @@ export default function Home() {
             <section ref={section1Ref} className="h-screen w-full flex flex-col items-center justify-center relative overflow-hidden bg-white">
                 {/* Background Banner */}
                 <div className="absolute inset-0 z-0">
-                    <img src="/banner-bg.png" alt="Background" className="w-full h-full object-cover opacity-10" />
+                    <img src="/banner-v2.png" alt="Background" className="w-full h-full object-cover opacity-20" />
                 </div>
                 <div className="absolute inset-0 z-0 opacity-10 pointer-events-none overflow-hidden"
                     style={{
@@ -351,12 +351,9 @@ export default function Home() {
                 ></div>
 
                 <div className="z-10 text-center space-y-10 animate-in fade-in slide-in-from-bottom-8 duration-1000 max-w-4xl px-6 relative">
-                    <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white border border-gray-200 shadow-xl mb-6">
-                        {/* Bhashini Logo */}
-                        <div className="flex items-center gap-2">
-                            <img src="/bhashini-logo.jpeg" alt="Bhashini Logo" className="w-8 h-8 rounded-full object-cover" />
-                            <span className="font-bold text-gray-900 tracking-tight">BHASHINI</span>
-                        </div>
+                    <div className="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-full bg-white border border-gray-200 shadow-xl mb-6">
+                        {/* Bhashini Logo Only */}
+                        <img src="/bhashini-logo.jpeg" alt="Bhashini Logo" className="w-16 h-16 object-contain" />
                     </div>
 
                     <h1 className="text-6xl md:text-8xl font-black text-gray-900 tracking-tighter leading-none mb-4">
